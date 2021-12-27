@@ -14,3 +14,5 @@ Usage: `python3 xxx.py`
 **_RDFVASP.py_**: Calculate RDF(Radial distribution function) of pair atoms from MSDVASP.py and MSDQE.py output file .pos.
 
 **_plot_trajectory.py_**: Plot motion trajectory graphs of atoms from MSDVASP.py and MSDQE.py output file .pos.
+
+![](D:\My_Documents\Melts\Basalt\md5\pyplot\Figures\Ca_3.jpg)
